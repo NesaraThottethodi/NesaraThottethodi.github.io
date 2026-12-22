@@ -1,1 +1,1 @@
-Hi, I'm Nesara Thottethodi. Welcome to my GitHub Pages site!
+My personal GitHub Pages site, using the Hacker Jekyll template. 
