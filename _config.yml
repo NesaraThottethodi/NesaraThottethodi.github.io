@@ -1,3 +1,6 @@
 remote_theme: pages-themes/hacker@v0.2.0
 plugins:
 - jekyll-remote-theme # add this line to the plugins list if you already have one
+timezone: America/Chicago
+title: Nesara Thottethodi
+description: A personal website to reflect my projects, games, and other experience
