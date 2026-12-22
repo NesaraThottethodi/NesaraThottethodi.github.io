@@ -1,2 +1,1 @@
-# NesaraThottethodi.github.io
-Personal website to reflect my projects, games, and other experience
+Hi, I'm Nesara Thottethodi. Welcome to my GitHub Pages site!
